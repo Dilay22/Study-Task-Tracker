@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>StudyTaskTracker</RootNamespace>
+    <AssemblyName>StudyTaskTracker</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ADO.NET provider for SQLite. Includes the native SQLite engine, so no extra setup is needed. -->
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="TaskListForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="TaskListForm.Designer.cs"><DependentUpon>TaskListForm.cs</DependentUpon></Compile>
+    <Compile Update="TaskEditorForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="TaskEditorForm.Designer.cs"><DependentUpon>TaskEditorForm.cs</DependentUpon></Compile>
+    <Compile Update="SummaryForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="SummaryForm.Designer.cs"><DependentUpon>SummaryForm.cs</DependentUpon></Compile>
+    <Compile Update="HelpForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="HelpForm.Designer.cs"><DependentUpon>HelpForm.cs</DependentUpon></Compile>
+  </ItemGroup>
+
+</Project>
